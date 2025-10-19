@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Rhode Clone</title>
+  <link rel="stylesheet" href="./style.css" />
+  <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+</head>
+<body>
+
+  <!--  Navbar -->
+  <header class="navbar" id="navbar">
+    <div data-aos="fade-down" data-aos-duration="1500" class="nav-left">
+      <a data-aos="fade-down" data-aos-duration="2000" href="#">SHOP</a>
+      <a data-aos="fade-down" data-aos-duration="2500" href="#">ABHOUT</a>
+      <a data-aos="fade-down" data-aos-duration="3000" href="#">FUTURES</a>
+    </div>
+    <div class="nav-center">
+      <div data-aos="fade-down" data-aos-duration="3500" class="logo">rhode</div>
+    </div>
+    <div class="nav-right">
+      <a data-aos="fade-down" data-aos-duration="4000" href="#">SEARCH</a>
+      <a data-aos="fade-down" data-aos-duration="4500" href="#">ACCOUNTS</a>
+      <a data-aos="fade-down" data-aos-duration="5000" href="#">CART(0)</a>
+    </div>
+  </header>
+
+  <section class="hero">
+    <video autoplay muted loop playsinline class="bg-video">
+      <source src="./videos/bg.mp4" type="video/mp4">
+      Your browser does not support the video tag.
+    </video>
+    <div class="hero-content">
+      <h1>Feels like rhode summer.</h1>
+      <a href="#" class="hero-btn">dip in</a>
+    </div>
+  </section>
+
+  <!--herosection-->
+<section class="product-slider-section">
+  <button class="arrow left-arrow" onclick="scrollLeft()">&#8592;</button>
+
+  <div class="scroll-container" id="scrollContainer">
+    <!-- Product 1 -->
+    <div class="product">
+      <video autoplay muted loop>
+        <source src="./videos/rhode prep.mp4" type="video/mp4">
+      </video>
+      <div class="overlay">
+        <span class="tag">prep</span>
+        <a href="#" class="buy-btn">
+          buy glazing milk – $32.00
+          <span class="price">2 fl oz / $32.00</span>
+        </a>
+      </div>
+    </div>
+
+    <div class="product">
+      <video autoplay muted loop>
+        <source src="./videos/blush.mp4" type="video/mp4">
+      </video>
+      <div class="overlay">
+        <span class="tag">blush</span>
+        <a href="#" class="buy-btn">
+          buy blush – $24.00
+          <span class="price">100ml / $24.00</span>
+        </a>
+      </div>
+    </div>
+
+    <div class="product">
+      <video autoplay muted loop>
+        <source src="./videos/kit.mp4" type="video/mp4">
+      </video>
+      <div class="overlay">
+        <span class="tag">kit</span>
+        <a href="#" class="buy-btn">
+          buy the kit – $117.00
+          <span class="price">100ml / $117.00</span>
+        </a>
+      </div>
+    </div>
+
+    <div class="product">
+      <video autoplay muted loop>
+        <source src="./videos/tint.mp4" type="video/mp4">
+      </video>
+      <div class="overlay">
+        <span class="tag">tint</span>
+        <a href="#" class="buy-btn">
+          buy lip tint – $18.00
+          <span class="price">100ml / $18.00</span>
+        </a>
+      </div>
+    </div>
+
+    <div class="product">
+      <video autoplay muted loop>
+        <source src="./videos/seal.mp4" type="video/mp4">
+      </video>
+      <div class="overlay">
+        <span class="tag">seal</span>
+        <a href="#" class="buy-btn">
+          buy burrier butter – $38.00
+          <span class="price">100ml / $38.00</span>
+        </a>
+      </div>
+    </div>
+
+    <div class="product">
+      <video autoplay muted loop>
+        <source src="./videos/shade.mp4" type="video/mp4">
+      </video>
+      <div class="overlay">
+        <span class="tag">shape</span>
+        <a href="#" class="buy-btn">
+          buy lip shape – $24.00
+          <span class="price">100ml / $24.00</span>
+        </a>
+      </div>
+    </div>
+
+    <div class="product">
+      <video autoplay muted loop>
+        <source src="./videos/case.mp4" type="video/mp4">
+      </video>
+      <div class="overlay">
+        <span class="tag">case</span>
+        <a href="#" class="buy-btn">
+          buy lip case – $30.00
+          <span class="price">100ml / $30.00</span>
+        </a>
+      </div>
+    </div>
+    
+  </div>
+
+  <button class="arrow right-arrow" onclick="scrollRight()">&#8594;</button>
+</section>
+
+<section class="peptide-section">
+  <div class="peptide-content">
+    <h2> peptide splash</h2>
+    <p> Your day-to-night essential for glossy, tinted lips all summer long. Peptide Lip Tint coats your lips in a sheer wash of color, leaving them feeling hydrated, visibly plump, and pilowy-soft.</p>
+    <a href="#" class="shop-btn">Shop Tint</a>
+  </div>
+
+  <div class="peptide-video">
+    <video autoplay muted loop playsinline>
+      <source src="./videos/slapsh.mp4" type="video/mp4">
+      Your browser does not support the video tag.
+    </video>
+  </div>
+</section>
+
+<section class="sun-section">
+  <div class="sun-video">
+    <video autoplay muted loop playsinline>
+      <source src="./videos/pocket blush.mp4" type="video/mp4" />
+      Your browser does not support the video tag.
+    </video>
+  </div>
+
+  <div class="sun-content">
+    <h2>sun flushed cheeks</h2>
+    <p>Reach for pink, coral, and toastly blush shades for hot days at the beach and golden hour evenings. We love Pocket Blush in Toasted Teddy, Spicy Marg, and Sleepy Girl to bring warmth to the face.</p>
+    <a href="#" class="shop-btn"> Pocket Blush</a>
+  </div>
+</section>
+
+<section class="sets-hero">
+  <div class="sets-overlay">
+    <h2>One of everything really good</h2>
+    <p> At rhode, our beauty philosophy is to make one of everything really good. To us, that means a collection of intentional, high-performance essentials you reach for on a daily basis. The ones you love, rely on, and always come back to.</p>
+    <a href="#" class="dip-btn"><span>shop rhode</span></a>
+  </div>
+</section>
+
+  <section class="travel-set">
+  <div class="travel-left">
+    <img src="./imgs/travel.jpg" alt="Travel Image">
+  </div>
+  <div class="travel-right">
+    <h2>Travel with rhode</h2>
+    <p>Bring your Rhode routine wherever you go. This travel-size set includes all three essentials in mini versions, perfect for staying glowing on the move.</p>
+    <button class="dip-button">get the set</button>
+    <div class="scrolling-text">
+      <span> travel *  travel *  travel *  travel *</span>
+    </div>
+  </div>
+</section>
+
+<section class="our-values-section">
+  <div class="container">
+    <div class="left-content">
+      <p>To RESTORE and NUTURE the skin you have now for lasting results that reveal themselves over time.</p>
+      <button class="values-btn">OUR VALUES</button>
+
+      <div class="values-list">
+        <div class="value-block">
+          <div class="line"></div>
+          <div class="value-text">mission</div>
+          <div class="line"></div>
+        </div>
+
+        <div class="value-block">
+          <div class="line"></div>
+          <div class="value-text">philanthropy</div>
+          <div class="line"></div>
+        </div>
+
+        <div class="value-block">
+          <div class="line"></div>
+          <div class="value-text">sustainability</div>
+          <div class="line"></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="right-img">
+      <img src="./imgs/value.jpg" alt="Values Image" />
+    </div>
+  </div>
+</section>
+
+<footer class="rhode-footer">
+  <div class="footer-newsletter">
+    <p>Join us on the rhode to an effortless glow. Get tips, tricks & deluxe content from Hailey.</p>
+    <form>
+      <input type="email" placeholder="Email Address" required />
+      <button type="submit">SUBSCRIBE</button>
+    </form>
+    <small>By signing up, you agree to our <a href="#">Privacy Policy</a>.</small>
+  </div>
+
+  <div class="footer-columns">
+    <div class="footer-column">
+      <h4>NAVIGATE</h4>
+      <a href="#">Shop</a>
+      <a href="#">About</a>
+      <a href="#">Story</a>
+      <a href="#">Events</a>
+    </div>
+
+    <div class="footer-column">
+      <h4>SOCIAL</h4>
+      <a href="#">Instagram</a>
+      <a href="#">TikTok</a>
+      <a href="#">YouTube</a>
+    </div>
+
+    <div class="footer-column">
+      <h4>OFFICIAL</h4>
+      <a href="#">Privacy</a>
+      <a href="#">Terms</a>
+      <a href="#">Accessibility</a>
+    </div>
+
+    <div class="footer-column">
+      <h4>SUPPORT</h4>
+      <p>We’re here M-F 9am - 5pm PST</p>
+      <a href="#">FAQ</a>
+      <a href="#">Contact</a>
+      <a href="#">Do Not Sell or Share My Personal Info</a>
+      <a href="#">Cookie Preferences</a>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>&copy; Rhode 2025</p>
+    <img src="./imgs/logo0.jpg" alt="Afterpay" />
+  </div>
+</footer>
+
+<script>
+  function scrollLeft() {
+    const container = document.getElementById('scrollContainer');
+    container.scrollBy({ left: -320, behavior: 'smooth' });
+  }
+
+  function scrollRight() {
+    const container = document.getElementById('scrollContainer');
+    container.scrollBy({ left: 320, behavior: 'smooth' });
+  }
+</script>
+
+  <script src="./script.js"></script>
+  <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+<script>
+    AOS.init();
+</script>
+</body>
+</html>
